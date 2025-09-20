@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=calendar_month,arrow_left,arrow_right"
+    />
+    <title>Datepicker UI</title>
+  </head>
+  <body>
+    <header><h1>A Static Datepicker</h1></header>
+    <main class="">
+      <!-- Section 1 starts here -->
+      <article class="static-datetime-picker">
+        <section class="date-input-field-and-btn-container standard-border">
+          <div>
+            <label for="date-input"> </label>
+            <input
+              class="date-input"
+              type="text"
+              name="Date Selector"
+              id=""
+              placeholder="09/20/2025"
+            />
+          </div>
+          <div class="cal-btn-container">
+            <button>
+              <span class="material-symbols-outlined"> calendar_month </span>
+            </button>
+          </div>
+        </section>
+        <!-- Section 1 ends here -->
+        <!-- Section 2 stats here -->
+        <section
+          class="standard-border month-year-navigation-weekdays-container"
+        >
+          <!-- Section 2 Row 1 starts here -->
+          <section class="month-year-navigator-container">
+            <button aria-label="Previous month">
+              <span class="material-symbols-outlined btn-prev">
+                arrow_left
+              </span>
+            </button>
+            <span class="month-year">September 2025</span>
+            <button aria-label="Next month">
+              <span class="material-symbols-outlined btn-next">
+                arrow_right
+              </span>
+            </button>
+          </section>
+          <!-- Section 2 Row 1 ends here -->
+          <!-- Section 2 Row 2 starts here -->
+          <section class="week-layout">
+            <span class="weekday-cell">S</span
+            ><span class="weekday-cell">M</span
+            ><span class="weekday-cell">T</span
+            ><span class="weekday-cell">W</span
+            ><span class="weekday-cell">T</span
+            ><span class="weekday-cell">F</span
+            ><span class="weekday-cell">S</span>
+          </section>
+          <!-- Section 2 Row 2 ends here -->
+        </section>
+        <!-- Section 2 Row 2 ends here -->
+
+        <!-- Section 3 starts here -->
+        <section class="">
+          <div class="week-layout top-bottom-border">
+            <span class="date-cell" aria-hidden="true">&nbsp;</span
+            ><span class="date-cell">1</span><span class="date-cell">2</span
+            ><span class="date-cell">3</span><span class="date-cell">4</span
+            ><span class="date-cell">5</span><span class="date-cell">6</span>
+          </div>
+          <div class="week-layout top-bottom-border">
+            <span class="date-cell">7</span><span class="date-cell">8</span
+            ><span class="date-cell">9</span><span class="date-cell">10</span
+            ><span class="date-cell">11</span><span class="date-cell">12</span
+            ><span class="date-cell">13</span>
+          </div>
+          <div class="week-layout top-bottom-border">
+            <span class="date-cell">14</span><span class="date-cell">15</span
+            ><span class="date-cell">16</span><span class="date-cell">17</span
+            ><span class="date-cell">18</span><span class="date-cell">19</span
+            ><span class="date-cell">20</span>
+          </div>
+          <div class="week-layout top-bottom-border">
+            <span class="date-cell">21</span><span class="date-cell">22</span
+            ><span class="date-cell">23</span><span class="date-cell">24</span
+            ><span class="date-cell">25</span><span class="date-cell">26</span
+            ><span class="date-cell">27</span>
+          </div>
+          <div class="week-layout top-bottom-border">
+            <span class="date-cell">28</span><span class="date-cell">29</span
+            ><span class="date-cell">30</span><span class="date-cell"></span
+            ><span class="date-cell" aria-hidden="true">&nbsp;</span
+            ><span class="date-cell"></span
+            ><span class="date-cell" aria-hidden="true">&nbsp;</span>
+          </div>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
